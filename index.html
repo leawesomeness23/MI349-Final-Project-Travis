@@ -2,58 +2,90 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Portfolio</title>
+  <title>Drew Travis - Portfolio</title>
   <link rel="stylesheet" href="styles.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
   <header>
     <nav>
-      <h1 class="logo">Drew's Portfolio</h1>
+      <div class="nav-brand">
+        <div class="logo-circle">DT</div>
+        <span>Drew Travis</span>
+      </div>
       <ul>
-        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About Me</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="projects.html">My Projects</a></li>
+        <li><a href="contact.html">Hire Me!</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="hero">
-      <img src="images/MElol.jfif" alt="Professional banner image">
-      <div class="hero-text">
-        <h2>Welcome to My Site</h2>
-        <p>Showcasing my work, ideas, and journey in digital design and development.</p>
-        <a href="projects.html" class="button">View My Work</a>
+      <div class="hero-left">
+        <div class="profile-circle">
+          <img src="MElol.jfif" alt="Drew Travis">
+        </div>
+      </div>
+      <div class="hero-right">
+        <h1>Drew Travis</h1>
+        <h2>Web Designer/Game Designer</h2>
+        <h3>IT Specialist</h3>
+        <p>I build games and websites, aiming to create content focused on interactibility, UX, and design polish.</p>
+        <p>I am a current student at Michigan State University, where I am studying to complete my Bachelor's degree in Information Science with a minor in IT.<br>I love playing videogames and creating things in that space, currently I am working on my own indie game currently.</p>
+        <div class="hero-buttons">
+          <a href="projects.html" class="button">My Portfolio</a>
+          <a href="contact.html" class="button">Contact Me</a>
+        </div>
+        <div class="skills-tags">
+          <span>Unity 6</span>
+          <span>Unreal 5</span>
+          <span>Meta AIO SDK</span>
+        </div>
       </div>
     </section>
 
     <section class="highlights">
-      <h2>What I Can Do</h2>
       <div class="cards">
-        <article>
+        <article class="card">
           <h3>Unreal & C++</h3>
-          <p>list different things made in these platforms lorem ipum dorem salor</p>
-          <a href="about.html">Learn More</a>
+          <p>Multiple games made with Unreal and C++, still largely experimenting with the platform.<br>Help with development on small team<br>Engine Building</p>
         </article>
-        <article>
+        <article class="card">
           <h3>HTML & CSS</h3>
-          <p>list list different things made in these platforms lorem ipum dorem salor things made in these platforms</p>
-          <a href="projects.html">See Projects</a>
+          <p>All of this website is made with HTML and CSS, and I am continuously developing multiple new websites that will be public soon.<br>in these platforms<br>lorem ipum dorem salor things made<br>in these platforms</p>
         </article>
-        <article>
+        <article class="card">
           <h3>Unity & C#</h3>
-          <p>list different things made in these platformlist different things made in these platformslorem ipum dorem salors</p>
-          <a href="contact.html">Contact Me</a>
+          <p>Majority of my projects have been completed in Unity and coded in C#, </p>
         </article>
       </div>
     </section>
-  </main>
 
-  <footer>
-    <p>&copy; 2025 Drew's Portfolio. All rights reserved.</p>
-  </footer>
+    <section class="completions-section">
+      <div class="completion-box">
+        <h3>Recent  Work Completions</h3>
+        <ul>
+          <li>UI/UX: Personal Website and resume</li>
+          <li>Unity (C#): Multitude of projects and other developments</li>
+          <li>Unreal (C++/BP): Some game building experience and a full tech demo</li>
+          <li>Web: This website!</li>
+          <li>Misc: Second to last semester of college!</li>
+        </ul>
+      </div>
+      <div class="completion-box">
+        <h3>What's Up Next?</h3>
+        <ul>
+          <li>UI/UX: Personal Website and resume</li>
+          <li>Unity (C#): multitude of projects</li>
+          <li>Unreal (C++/BP): list other accomplishments</li>
+          <li>Web:</li>
+          <li>Misc:</li>
+        </ul>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
