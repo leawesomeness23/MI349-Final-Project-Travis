@@ -423,108 +423,157 @@ nav a.active {
     height: 240px;
   }
 }
-/* Resume Section Styles */
-.resume-section {
+/* Fix for Contact Page - Ensure cards display correctly */
+.highlights .cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+.highlights .card {
+  background-color: #4a4a4a;
+  padding: 2.5rem 1.8rem;
+  border-radius: 12px;
+  border: 2px solid #5ec4d4;
+  box-shadow: 0 0 25px rgba(94, 196, 212, 0.4),
+              0 0 40px rgba(94, 196, 212, 0.2);
+  transition: all 0.3s ease;
+}
+
+.highlights .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 35px rgba(94, 196, 212, 0.6),
+              0 0 50px rgba(94, 196, 212, 0.3);
+}
+
+.highlights .card h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+  text-align: center;
+}
+
+.highlights .card p {
+  color: #d0d0d0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.highlights .card a {
+  color: #5ec4d4;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.highlights .card a:hover {
+  color: #7dd4e0;
+  text-decoration: underline;
+}
+
+/* Ensure contact form section displays correctly */
+.contact-form-section {
   max-width: 1400px;
   margin: 0 auto;
   padding: 3rem 2rem 4rem;
 }
 
-.resume-section h2 {
-  font-size: 2.5rem;
-  font-weight: 600;
-  margin-bottom: 2rem;
-  text-align: center;
-  color: #ffffff;
-}
-
-.resume-container {
-  max-width: 900px;
+.contact-form-container {
+  max-width: 800px;
   margin: 0 auto;
   background-color: #4a4a4a;
-  padding: 2rem;
+  padding: 3rem 2.5rem;
   border-radius: 12px;
   border: 2px solid #5ec4d4;
   box-shadow: 0 0 25px rgba(94, 196, 212, 0.4),
               0 0 40px rgba(94, 196, 212, 0.2);
-  text-align: center;
 }
 
-.resume-image {
-  width: 100%;
-  max-width: 800px;
-  height: auto;
-  border-radius: 8px;
+.contact-form-container h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #ffffff;
+  border-bottom: 2px solid #5ec4d4;
+  padding-bottom: 1rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #2a2a2a;
   border: 2px solid #666;
-  cursor: pointer;
+  border-radius: 6px;
+  color: #ffffff;
   transition: all 0.3s ease;
 }
 
-.resume-image:hover {
-  transform: scale(1.02);
-  box-shadow: 0 0 20px rgba(94, 196, 212, 0.5);
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #5ec4d4;
+  box-shadow: 0 0 10px rgba(94, 196, 212, 0.3);
 }
 
-.resume-note {
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: #5ec4d4;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
   margin-top: 1rem;
-  color: #c0c0c0;
-  font-size: 0.9rem;
-  font-style: italic;
 }
 
-/* Card Image Styles */
-.card-with-image {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.submit-button:hover {
+  background-color: #7dd4e0;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(94, 196, 212, 0.4);
 }
 
-.card-image {
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
-  margin: 1rem 0;
-  border: 2px solid #5ec4d4;
-  box-shadow: 0 0 15px rgba(94, 196, 212, 0.3);
+.submit-button:active {
+  transform: translateY(0);
 }
 
-@media (max-width: 768px) {
-  .resume-section {
-    padding: 2rem 1rem 3rem;
-  }
-  
-  .resume-section h2 {
-    font-size: 2rem;
-  }
-  
-  .resume-container {
-    padding: 1.5rem;
-  }
-  
-  .resume-image {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 480px) {
-  .resume-section h2 {
-    font-size: 1.8rem;
-  }
-  
-  .resume-container {
-    padding: 1rem;
-  }
-}
-
-/* About Page Alternating Layout */
-.about-sections {
+/* About Page ONLY - Using unique class name to avoid conflicts */
+.about-page-sections {
   max-width: 1400px;
   margin: 0 auto;
   padding: 3rem 2rem;
 }
 
-.about-sections h2 {
+.about-page-sections h2 {
   font-size: 2.5rem;
   font-weight: 600;
   margin-bottom: 3rem;
@@ -601,11 +650,11 @@ nav a.active {
 }
 
 @media (max-width: 768px) {
-  .about-sections {
+  .about-page-sections {
     padding: 2rem 1rem;
   }
   
-  .about-sections h2 {
+  .about-page-sections h2 {
     font-size: 2rem;
   }
   
