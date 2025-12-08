@@ -11,8 +11,6 @@ body {
   line-height: 1.6;
   min-height: 100vh;
 }
-
-/* Header & Navigation */
 header {
   position: sticky;
   top: 0;
@@ -72,7 +70,6 @@ nav a.active {
   color: #888888;
 }
 
-/* Hero Section */
 .hero {
   display: grid;
   grid-template-columns: 380px 1fr;
@@ -175,7 +172,6 @@ nav a.active {
   color: #e0e0e0;
 }
 
-/* Cards Section */
 .highlights {
   padding: 2rem 2rem 3rem;
   max-width: 1400px;
@@ -227,7 +223,6 @@ nav a.active {
   text-align: left;
 }
 
-/* Contact Links Styling */
 .card a {
   color: #5ec4d4;
   text-decoration: none;
@@ -240,7 +235,6 @@ nav a.active {
   text-decoration: underline;
 }
 
-/* Completions Section */
 .completions-section {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -278,7 +272,6 @@ nav a.active {
   margin-bottom: 0.5rem;
 }
 
-/* Projects Page */
 .projects-page {
   max-width: 1400px;
   margin: 0 auto;
@@ -350,7 +343,6 @@ nav a.active {
   align-self: flex-start;
 }
 
-/* Gallery Grid */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -385,11 +377,8 @@ nav a.active {
   color: #d0d0d0;
 }
 
-/* ============================================
-   RESPONSIVE DESIGN - MOBILE FRIENDLY
-   ============================================ */
 
-/* Tablet Landscape - 1200px and below */
+
 @media (max-width: 1200px) {
   .hero {
     grid-template-columns: 300px 1fr;
@@ -409,7 +398,6 @@ nav a.active {
   }
 }
 
-/* Tablet Portrait - 968px and below */
 @media (max-width: 968px) {
   nav {
     padding: 1rem;
@@ -419,7 +407,6 @@ nav a.active {
     gap: 1rem;
   }
   
-  /* Stack hero section vertically */
   .hero {
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -447,19 +434,16 @@ nav a.active {
     justify-content: center;
   }
   
-  /* Stack cards vertically */
   .cards {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
   
-  /* Stack completion boxes vertically */
   .completions-section {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
   
-  /* Stack project items vertically */
   .project-item {
     grid-template-columns: 1fr;
   }
@@ -473,7 +457,6 @@ nav a.active {
     padding: 2rem;
   }
   
-  /* Gallery - 3 columns on tablet */
   .gallery-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -484,7 +467,6 @@ nav a.active {
   }
 }
 
-/* Mobile - 768px and below */
 @media (max-width: 768px) {
   nav {
     flex-direction: column;
@@ -527,7 +509,6 @@ nav a.active {
     font-size: 1.3rem;
   }
   
-  /* Gallery - 2 columns on mobile */
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
@@ -545,24 +526,20 @@ nav a.active {
   .project-content p {
     font-size: 1rem;
   }
-  
   .highlights,
   .projects-page {
     padding: 2rem 1rem;
   }
-  
   .highlights h2,
   .projects-page h2 {
     font-size: 1.8rem;
     margin-bottom: 2rem;
   }
-  
   .completion-box {
     padding: 1.5rem 1.5rem;
   }
 }
 
-/* Small Mobile - 480px and below */
 @media (max-width: 480px) {
   .profile-circle {
     width: 200px;
@@ -617,11 +594,6 @@ nav a.active {
     font-size: 0.85rem;
   }
 }
-
-/* ============================================
-   CONTACT FORM SECTION
-   ============================================ */
-
 .contact-form-section {
   max-width: 1400px;
   margin: 0 auto;
@@ -714,7 +686,6 @@ nav a.active {
   transform: translateY(0);
 }
 
-/* Contact Form Responsive */
 @media (max-width: 768px) {
   .contact-form-section {
     padding: 2rem 1rem 3rem;
